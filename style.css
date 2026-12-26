@@ -198,6 +198,11 @@ h1 em { font-style: italic; color: var(--mint-light); }
 .faq summary { cursor: pointer; font-weight: 600; color: var(--ink); }
 .faq details p { margin: 10px 0 0; color: #4d4646; }
 
+/* App Store badge */
+.store-badge { display: inline-block; border-radius: 10px; transition: transform .15s ease; }
+.store-badge img { display: block; width: 180px; height: auto; }
+.store-badge:hover { transform: translateY(-1px); }
+
 /* CTA band */
 .cta { background: linear-gradient(160deg, var(--mauve), var(--charcoal)); padding: 80px 0; text-align: center; }
 .cta p { color: var(--muted); margin: 0 auto 26px; max-width: 32rem; }
